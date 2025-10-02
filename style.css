@@ -29,7 +29,7 @@ h2 {
 }
 #progress-bar {
   position: fixed;
-  top: 82px;
+  top: 62px;
   left: 0;
   height: 3px;
   background: var(--secondary-color);
@@ -42,9 +42,6 @@ ul {
 
 a {
   text-decoration: none;
-}
-.nav-data img {
-  width: 80px;
 }
 /* Scroll Up */
 .scroll-up {
@@ -120,7 +117,7 @@ a {
   position: fixed;
   width: 100%;
   z-index: 1;
-  height: 85px;
+  height: 65px;
   align-items: center;
   justify-content: center;
 }
@@ -131,7 +128,9 @@ a {
   justify-content: space-between;
   align-items: center;
 }
-
+.nav-data img {
+  width: 65px;
+}
 #name {
   color: var(--primary-color);
   font-size: 24px;
@@ -220,9 +219,7 @@ a {
 #skills,
 #education,
 #experience,
-#projects,
-#tutorials,
-#testimonials {
+#projects {
   padding: 6rem 0;
 }
 
@@ -233,7 +230,7 @@ a {
 #about .about-content {
   margin-top: 4rem;
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 2fr 1.5fr;
   column-gap: 5rem;
   color: var(--gray);
 }
@@ -259,7 +256,6 @@ a {
 
 /* Skills Start */
 #skills,
-#tutorials,
 #education {
   background-color: var(--primary-color);
 }
@@ -315,7 +311,6 @@ a {
 /* Skills End */
 /* Education Start */
 #experience,
-#testimonials,
 #contact {
   background-color: #00f4ab13;
 }
@@ -375,12 +370,6 @@ a {
 }
 
 /* Education End */
-/** Testimonials Start  */
-#testimonials img {
-  width: 100%;
-  margin-top: 2rem;
-}
-/** Testimonials End  */
 /* Projects Start */
 #projects {
   background-color: #ecf0f3;
@@ -401,7 +390,7 @@ a {
   background-color: #fff;
 }
 #projects .row .card .noImg {
-  margin: 10px 0;
+  margin-bottom: 10px;
   border-radius: 5px;
 }
 #projects .row .card .card-content h3 {
@@ -430,69 +419,6 @@ a {
 }
 
 /* Projects End */
-/* Tutorials Start */
-
-#tutorials .tutorials-content {
-  margin-top: 2rem;
-}
-
-#tutorials .tutorials-content .row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  justify-content: space-between;
-  align-items: center;
-  column-gap: 1.5rem;
-}
-
-#tutorials .tutorials-content .row .card .card-content {
-  background-color: #fff;
-  padding: 20px;
-  border-bottom-right-radius: 10px;
-  border-bottom-left-radius: 10px;
-}
-
-#tutorials .tutorials-content .row .card .card-content h4 {
-  font-weight: 500;
-  font-size: 18px;
-  margin-bottom: 20px;
-}
-
-#tutorials .tutorials-content .row .card .card-content a,
-#projects .row .card .card-content a {
-  font-size: 12px;
-  font-weight: 500;
-  padding: 8px 12px;
-}
-
-#tutorials .tutorials-content .row .card .card-content .links {
-  display: flex;
-  justify-content: space-between;
-}
-
-#tutorials .tutorials-content .row img {
-  display: block;
-  width: 100%;
-  border-top-right-radius: 10px;
-  border-top-left-radius: 10px;
-}
-
-#tutorials .tutorials-content h3 {
-  color: #fff;
-  font-size: 24px;
-  font-weight: 400;
-  margin-bottom: 10px;
-}
-
-#tutorials .tutorials-content hr {
-  margin: 2rem 0;
-  background-color: var(--secondary-color);
-  width: 100%;
-  height: 3px;
-  border: none;
-}
-
-/* Tutorials End */
-
 /* Contact Start */
 #contact {
   padding: 4rem 0;
@@ -549,6 +475,10 @@ a {
   margin-bottom: 15px;
 }
 
+#footer .footer-top .row .col-1 i {
+  color: var(--secondary-color);
+}
+
 #footer .footer-top .row .col-2 ul li a {
   display: inline-block;
   margin-bottom: 10px;
@@ -601,7 +531,7 @@ a {
 @media (max-width: 860px) {
   /* Navbar ul */
   #home .navbar nav .nav-menu {
-    opacity: 0;
+    display: none;
     flex-direction: column;
     justify-content: center;
     width: 100%;
@@ -609,13 +539,13 @@ a {
     background-color: #fff;
     padding: 20px;
     position: absolute;
-    top: 80px;
+    top: 65px;
     left: 0;
     transition: all 0.3s ease;
   }
 
   #home .navbar nav .nav-menu.active {
-    opacity: 1;
+    display: block;
   }
 
   #home .navbar nav .nav-menu li {
@@ -709,8 +639,7 @@ a {
   #experience .card .card-content p {
     font-size: 14px;
   }
-  #projects .row,
-  #tutorials .tutorials-content .row {
+  #projects .row {
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
   }
@@ -765,7 +694,6 @@ a {
   }
 
   #projects .row,
-  #tutorials .tutorials-content .row,
   #footer .footer-top .row {
     grid-template-columns: 1fr;
   }
