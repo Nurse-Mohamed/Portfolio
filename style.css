@@ -388,6 +388,7 @@ a {
   border-bottom-left-radius: 5px;
   border-top: 1px solid rgb(176, 176, 176);
   background-color: #fff;
+  margin-bottom: 20px;
 }
 #projects .row .card .noImg {
   margin-bottom: 10px;
@@ -704,3 +705,4 @@ a {
 }
 
 /* Respnsiveness End */
+
